@@ -1,5 +1,3 @@
-# Olá! Bem-vindo(a) ao meu perfil 👋
-
 ## 📝 Sobre mim
 
 Sou **Matheus Virgolino**, estudante de Ciência da Computação na UFCG e pesquisador e desenvolvedor em Inteligência Artificial.
